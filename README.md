@@ -46,7 +46,7 @@ G40,high,yes,excellent,yes
 7) Explorer shows many options. In that click on ‘open file’ and select the arff file
 8) Click on edit button which shows buying table on weka.
 ### OUTPUT:
-<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/ef3574ff-b22e-4d83-a1a8-77a226f6ae46" />
+<img width="950" height="510" alt="image" src="https://github.com/user-attachments/assets/74d5dd63-5434-43db-aa09-429bcc209d2b" />
 
 
 ### Procedure for Association Rules:
@@ -58,7 +58,8 @@ G40,high,yes,excellent,yes
 6) Click on Start button and output will be displayed on the right side of the window.
 
 ### OUTPUT:
-<img width="1918" height="1077" alt="image" src="https://github.com/user-attachments/assets/b53e3016-e73c-4758-be09-fb7829d4b2dd" />
+<img width="1836" height="1015" alt="image" src="https://github.com/user-attachments/assets/51845809-8da9-4f02-8e97-9813b5e66315" />
+
 
 
 ### RESULT: 
